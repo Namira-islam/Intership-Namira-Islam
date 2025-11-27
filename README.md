@@ -3,16 +3,16 @@
 This workspace contains a simple interactive widget that teaches 6th graders how variables store and change a value.
 
 Files added:
-- `index.html` — single-file HTML with embedded CSS and JS. Open this file in a browser to try the interactive demo.
+- `assets/src/html/widget.html` — single-file HTML with embedded CSS and JS. Open this file in a browser to try the interactive demo.
 
 How to preview locally:
 
 ```bash
 # from the repository root
-xdg-open index.html   # Linux: opens the file in your default browser
+xdg-open assets/src/html/widget.html   # Linux: opens the file in your default browser
 # or serve with a simple HTTP server:
 python3 -m http.server 8000
-# then visit http://localhost:8000/index.html
+# then visit http://localhost:8000/assets/src/html/widget.html
 ```
 
 How to publish to GitHub (summary):
